@@ -1,0 +1,153 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: radial-gradient(circle at top, #020617, #000);
+    color:white;
+    overflow:hidden;
+}
+
+/* NAVBAR */
+.navbar{
+    background: linear-gradient(90deg,#020617,#0f172a);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.6);
+    min-height: 72px;
+    display: flex;
+    align-items: center;
+}
+
+/* TITULO NAVBAR PRO */
+.titulo-navbar{
+    font-size: 38px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    background: linear-gradient(90deg,#22d3ee,#38bdf8,#a855f7,#ec4899);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow:
+        0 0 10px rgba(56,189,248,0.8),
+        0 0 25px rgba(168,85,247,0.7),
+        0 0 40px rgba(236,72,153,0.6);
+}
+
+/* CONTENEDOR */
+.app-container{
+    height: calc(100vh - 132px);
+    display:grid;
+    grid-template-columns: 380px 1fr;
+    gap:20px;
+    padding:20px;
+}
+
+/* PANEL IZQUIERDO */
+.panel{
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(15px);
+    border-radius:25px;
+    padding:30px;
+    border:1px solid rgba(255,255,255,0.1);
+    box-shadow: 0 0 40px rgba(0,0,0,0.6);
+}
+
+/* TITULO PRINCIPAL */
+.panel h1{
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    background: linear-gradient(90deg,#38bdf8,#6366f1,#ec4899);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 20px rgba(56,189,248,0.4);
+}
+
+/* TEXTO */
+.panel p{
+    color:#cbd5e1;
+    font-size:16px;
+    line-height:1.6;
+}
+
+/* BOTONES */
+.controls{
+    margin-top:30px;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+button{
+    padding:14px;
+    border:none;
+    border-radius:14px;
+    font-weight:600;
+    font-size:16px;
+    cursor:pointer;
+    transition: all 0.3s ease;
+}
+
+/* BOTÓN NORMAL */
+#btnNormal{
+    background: linear-gradient(90deg,#3b82f6,#2563eb);
+    color:white;
+    box-shadow: 0 0 15px rgba(59,130,246,0.5);
+}
+
+#btnNormal:hover{
+    transform: scale(1.05);
+}
+
+/* BOTÓN ANAGLIFO */
+#btnAnaglifo{
+    background: linear-gradient(90deg,#ef4444,#dc2626);
+    color:white;
+    box-shadow: 0 0 15px rgba(239,68,68,0.5);
+}
+
+#btnAnaglifo:hover{
+    transform: scale(1.05);
+}
+
+/* VISOR */
+#viewer{
+    width:100%;
+    height:100%;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.8);
+}
+
+/* FOOTER */
+footer{
+    height:60px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#020617;
+    color:#94a3b8;
+    font-size:14px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    body{
+        overflow:auto;
+    }
+
+    .titulo-navbar{
+        font-size: 26px;
+    }
+
+    .app-container{
+        grid-template-columns:1fr;
+        height:auto;
+    }
+
+    #viewer{
+        height:500px;
+    }
+}
